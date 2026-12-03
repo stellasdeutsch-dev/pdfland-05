@@ -4,7 +4,7 @@
 
 - Behance: https://www.behance.net/gallery/121422229/remont-kvartir-LANDING-PAGE-QUIZ
 - GitHub Pages: https://stellasdeutsch-dev.github.io/pdfland-05/
-- Figma: FIGMA_URL
+- Figma: https://www.figma.com/design/2bBiFrBeX7lApfPFD3zsMC — страницы «Оригинал», «Сайт», «Токены», «Компоненты», «Блоки»
 - Исходники: `source/05_source_01.png` … `05_source_18.png` (18 скриншотов). Склейка в один макет: `check/05_reference_stitched.png`.
 
 На макете бренд TRUST-REMONT. На публичной странице он заменён нейтральным NOVA-REMONT, телефон на 8 (495) 000-00-00, адрес на «Москва, ул. Примерная, 1». В Figma на странице «Оригинал» оставлены исходные скриншоты.
@@ -17,6 +17,7 @@
 - Пиксели, которые отличаются больше чем на 8% (как `compare -metric AE -fuzz 8%`): 7,30% (1 305 492 из 17 873 280).
 - Почти всё это текст: Circe заменён на Mulish, у него другая ширина и рисунок букв. Картинки, отступы, сетка и цвета совпадают.
 - Скриншоты трёх ширин: `check/05_1440.png`, `check/05_834.png`, `check/05_390.png`.
+- Страница «Сайт 1440» из Figma: `check/05_figma_1440.png`.
 
 ## Токены (`css/tokens.css`)
 
