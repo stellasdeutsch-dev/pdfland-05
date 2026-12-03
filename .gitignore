@@ -1,0 +1,5 @@
+source/
+check/05_diff.png
+check/05_reference_stitched.png
+.DS_Store
+__pycache__/
